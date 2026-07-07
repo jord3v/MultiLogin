@@ -2,8 +2,7 @@
   "manifest_version": 3,
   "name": "MultiLogin",
   "version": "1.0.26",
-  "description": "__MSG_appDesc__",
-  "default_locale": "en",
+  "description": "Use múltiplas contas ao mesmo tempo em qualquer site. Crie uma aba independente com apenas um clique.",
   "icons": {
     "128": "icon_128.png"
   },
