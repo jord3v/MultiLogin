@@ -11,7 +11,7 @@
   },
   "action": {
     "default_icon": "icon_128.png",
-    "default_title": "New unique Tab"
+    "default_title": "Nova Guia Isolada"
   },
   "content_scripts": [
     {

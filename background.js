@@ -327,7 +327,7 @@ chrome.action.onClicked.addListener(async () => {
         let n = (c.use || 0) + 1;
         chrome.storage.sync.set({ use: n });
         chrome.tabs.create({}, async function (tab) {
-            await setTabProfile(tab.id, tab.id + "_@@@_");
+            await setTabProfile(tab.id, n + "_@@@_");
         });
     });
 });
@@ -365,12 +365,12 @@ chrome.runtime.onInstalled.addListener(async (details) => {
     // Create Context Menus
     chrome.contextMenus.create({
         id: "duplicate_new_identity",
-        title: "Duplicate Page in New Identity",
+        title: "Duplicar Página em Nova Identidade",
         contexts: ["page", "image"]
     });
     chrome.contextMenus.create({
         id: "open_link_new_identity",
-        title: "Open Link in New Identity",
+        title: "Abrir Link em Nova Identidade",
         contexts: ["link"]
     });
 });
@@ -391,7 +391,7 @@ chrome.contextMenus.onClicked.addListener(async (info, tab) => {
         let n = (c.use || 0) + 1;
         chrome.storage.sync.set({ use: n });
         chrome.tabs.create({ url: url }, async function (newTab) {
-            await setTabProfile(newTab.id, newTab.id + "_@@@_");
+            await setTabProfile(newTab.id, n + "_@@@_");
         });
     });
 });
