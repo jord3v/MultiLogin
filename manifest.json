@@ -1,8 +1,16 @@
 {
-  "background": {
-    "page": "background.html"
+  "manifest_version": 3,
+  "name": "MultiLogin",
+  "version": "1.0.26",
+  "description": "__MSG_appDesc__",
+  "default_locale": "en",
+  "icons": {
+    "128": "icon_128.png"
   },
-  "browser_action": {
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
     "default_icon": "icon_128.png",
     "default_title": "New unique Tab"
   },
@@ -19,25 +27,18 @@
       "run_at": "document_start"
     }
   ],
-  "content_security_policy": "script-src 'self' https://www.google-analytics.com; object-src 'self'",
-  "description": "__MSG_appDesc__",
-  "icons": {
-    "128": "icon_128.png"
-  },
-  "manifest_version": 2,
-  "name": "MultiLogin",
   "permissions": [
     "contextMenus",
     "cookies",
     "storage",
     "tabs",
-    "http://*/*",
-    "https://*/*",
     "webRequest",
-    "webRequestBlocking",
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
     "webNavigation"
   ],
-  "update_url": "https://clients2.google.com/service/update2/crx",
-  "default_locale": "en",
-  "version": "1.0.26"
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
 }
